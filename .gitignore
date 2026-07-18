@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+backend-spring/target/
+frontend-react/dist/
+android-app/.gradle/
+android-app/app/build/
+android-app/build/
+android-app/local.properties
+android-app/.idea/
+android-app/*.iml
+
+# Runtime / generated
+backend-spring/generated/qrcodes/
+log/
+data/
+
+# Environment & secrets
+.env
+backend-spring/.env
+
+# IDE & OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# JVM crash logs
+hs_err_pid*.log
+replay_pid*.log
+
+# Logs
+*.log
